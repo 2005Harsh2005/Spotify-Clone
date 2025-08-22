@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+.navbar{
+    height: 60px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.logo{
+    color: white;
+    height: auto;
+    width: 250px;
+    gap:25px;
+    /* margin-left: 20px;
+    margin-top: 20px; */
+    display: flex;
+    align-items: center;
+}
+.logo i{
+    font-size: 22px;
+    color: white;
+    cursor: pointer;
+}
+.nav-items{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.fa-spotify{
+    margin-left: 10px;
+   
+}
+.fa-house{
+    font-size: 30px;
+    color: #ffff;
+   height: 30px;
+    margin-left: 30px;
+
+}
+.fa-magnifying-glass{
+    font-size: 30px;
+    color: white;
+    margin-left: 30px;
+}
+.fa-arrow-down{
+    color: white;
+    margin-left: 890px;
+
+}
+
+
+.text{
+    display: flex;
+    color:white;
+    cursor: pointer;
+    font-size: 0.85rem;
+margin-left: 15px;
+}
+.sign-up{
+    display: flex;
+    color: white;
+    font-size: 0.85rem;
+    margin-left: 70px;
+    cursor: pointer;
+}
+.log-in{
+    margin-left: 75px;
+    margin-right: 20px;
+    /* gap: 20px; */
+    width: 50px;
+    color: black;
+    background-color: white;
+    border-radius: 10%;
+    cursor: pointer;
+}
+.border:hover{
+    border:1.5px solid white;
+}
+/* Main Section */
+.main {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Left: Trending Songs */
+.trending {
+    flex: 3; /* bada section */
+    background: #181818;
+    padding: 20px;
+    border-radius: 10px;
+    min-height:600px ;
+}
+
+
+
+.songs{
+    display: grid;
+grid-template-columns: repeat(auto-fill , minmax(160px, 1fr));
+    gap:20px;
+  
+}
+.song{
+    width: 100%;
+    background: #282828;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    color: white;
+    transition: transform 0.2s ease , background 0.3s;
+    cursor: pointer;
+      
+}
+.song:hover{
+    transform: scale(1.05);
+    background: #333;
+}
+
+.song-img{
+    width: 100%;
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 6px;
+    margin-bottom: 10px;
+
+}
+
+.song .title{
+    font-size: 14px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+.song .artist{
+    font-size: 12px;
+    color: #b3b3b3;
+}
+
+/** Footer 1**/
+.foot-panel1{
+    background-color: #222f3d;
+    color: white;
+    height: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.foot-panel1 .footer-section{
+    min-width: 150px;
+    margin: 10px;
+}
+.foot-panel1 h3{
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #1db954;
+}
+.footer-section ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.foot-panel1 ul li{
+    margin: 6px 0;
+}
+
+ .foot-panel1 ul li  a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+.foot-panel1 ul li a:hover{
+    color: #fff;
+    text-decoration: underline;
+}
+
+.icons{
+    margin-top:50px ;
+    justify-content: space-evenly;
+}
